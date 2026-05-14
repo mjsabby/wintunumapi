@@ -1,0 +1,6 @@
+rust/target/
+csharp/obj/
+csharp/objd/
+csharp/bin/
+python/__pycache__/
+cpp/*.obj

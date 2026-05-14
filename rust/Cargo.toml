@@ -1,0 +1,15 @@
+[package]
+name        = "wintun_session"
+version     = "0.1.0"
+edition     = "2021"
+description = "Clean-room user-mode wintun session client."
+license     = "MIT"
+publish     = false
+
+[lib]
+path = "src/lib.rs"
+
+[target.'cfg(windows)'.dependencies]
+# Intentionally no dependencies: this crate vendors its own raw Win32 FFI
+# declarations so it can be dropped into any single-exe project without
+# pulling in `windows`, `windows-sys`, or `winapi`.
